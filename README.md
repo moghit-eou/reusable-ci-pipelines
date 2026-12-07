@@ -16,6 +16,11 @@ Built during **Google Summer of Code 2026** with [INCF](https://www.incf.org/) a
 running in production across the
 [Medical Informatics Platform](https://github.com/Medical-Informatics-Platform).
 
+> NOTE:
+> This is now an official OWASP project: [OWASP Reusable Security Pipelines](https://owasp.org/projects/reusable-security-pipelines) (Incubator).
+
+> Development may move to [OWASP/Reusable-Security-Pipelines](https://github.com/OWASP/Reusable-Security-Pipelines) later. Until then, this repository is the active one.
+
 ---
 
 ## The pipelines
