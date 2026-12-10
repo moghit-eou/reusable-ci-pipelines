@@ -4,7 +4,7 @@
 # =============================================================================
 # Digest-pinned: the tag alone can be re-pointed upstream at any time. Renovate
 # bumps the digest (dockerfile manager, pinDigests) after the 7-day release age.
-FROM ubuntu:24.04@sha256:008173c23f95b170204355c12626cb5a965d779a7e1283b09e9cffbb1bf33ca3 AS toolbox-base
+FROM ubuntu:24.04@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391 AS toolbox-base
 
 ENV DEBIAN_FRONTEND=noninteractive
 
